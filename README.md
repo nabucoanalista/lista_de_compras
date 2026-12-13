@@ -6,7 +6,7 @@ Projeto de estudo e prática de desenvolvimento web em PHP, com telas de login, 
 
 - Tela de login (`index.php`)
 - Cadastro de usuário (`cadastrar.php`)
-- Recuperação de senha (`recuperar_senha.php`)
+- Recuperação de senha (`recuperar-senha.php`)
 - Página inicial com estrutura de lista de compras (`home.php`)
 - Validações de formulário e mensagens de retorno nas telas de autenticação
 
